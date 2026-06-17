@@ -1,0 +1,17 @@
+[package]
+name = "myers-diff-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Myers O(ND) shortest-edit-script diff with unified-diff output and a file CLI"
+license = "MIT"
+
+[[bin]]
+name = "diff"
+path = "src/bin/diff.rs"
+
+[lib]
+name = "myers_diff"
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = 3
